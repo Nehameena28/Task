@@ -22,7 +22,7 @@ function App() {
       </header>
 
       {/* Hero Section */}
-      <section className="px-6 py-20 relative overflow-hidden" style={{background: 'linear-gradient(135deg, #0a0a2e 0%, #16213e 25%, #0f3460 50%, #2563eb 100%)'}}>
+      <section className="px-6 py-20 relative overflow-hidden" style={{background: 'linear-gradient(to top, #0a0a2e, #2563eb)'}}>
         <div className="absolute top-0 left-0 w-96 h-96 bg-cyan-400/20 transform -rotate-45 -translate-x-48 -translate-y-48"></div>
         <div className="absolute bottom-0 right-0 w-80 h-80 bg-cyan-400/15 transform rotate-45 translate-x-40 translate-y-40"></div>
         <div className="absolute top-1/2 right-0 w-64 h-64 bg-cyan-400/10 transform rotate-12 translate-x-32"></div>
