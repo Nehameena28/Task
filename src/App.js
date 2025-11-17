@@ -99,7 +99,7 @@ function App() {
       </section>
 
       {/* About Section */}
-      <section className="px-6 py-20 relative overflow-hidden" style={{background: 'linear-gradient(135deg, #010c5f 0%, #19548b 100%)'}}>
+      <section className="px-6 py-20 relative overflow-hidden" style={{background: 'linear-gradient(to top, #0a0a2e, #2563eb)'}}>
         <div className="absolute top-0 left-0 w-96 h-96 bg-cyan-400/20 transform -rotate-45 -translate-x-48 -translate-y-48"></div>
         <div className="absolute bottom-0 right-0 w-80 h-80 bg-cyan-400/15 transform rotate-45 translate-x-40 translate-y-40"></div>
         <div className="absolute top-1/2 right-0 w-64 h-64 bg-cyan-400/10 transform rotate-12 translate-x-32"></div>
@@ -116,7 +116,7 @@ function App() {
             </p>
             <button className=" font-semibold text-lg">More →</button>
           </div>
-          <div className="flex justify-center">
+          {/* <div className="flex justify-center">
             <div className="w-96 h-96 relative">
               <div className="absolute inset-0 bg-gradient-to-br from-cyan-400/30 to-blue-600/30 rounded-full animate-pulse"></div>
               <div className="absolute inset-4 bg-gradient-to-br from-cyan-400/20 to-blue-600/20 rounded-full"></div>
@@ -132,7 +132,11 @@ function App() {
               <div className="absolute bottom-12 left-12 w-3 h-3 bg-blue-400 rounded-full animate-ping" style={{animationDelay: '0.5s'}}></div>
               <div className="absolute top-1/3 left-8 w-2 h-2 bg-cyan-300 rounded-full animate-ping" style={{animationDelay: '1s'}}></div>
             </div>
-          </div>
+          </div> */}
+
+        <div className="flex justify-center">
+          <img src="/about.png" className="mix-blend-screen opacity-80" alt="About Kodanda" />
+        </div>
         </div>
       </section>
     </div>
